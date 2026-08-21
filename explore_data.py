@@ -42,7 +42,7 @@ def main():
     cov_matrix = daily_returns.cov() * TRADING_DAYS_PER_YEAR
     print("\nAnnualized covariance matrix shape:", cov_matrix.shape)
  
-    # Save these for Day 3, so we don't recalculate every time
+    # Saving these for Day 3, so we don't recalculate every time
     expected_returns.to_csv("expected_returns.csv")
     cov_matrix.to_csv("cov_matrix.csv")
     print("\nSaved expected_returns.csv and cov_matrix.csv")
